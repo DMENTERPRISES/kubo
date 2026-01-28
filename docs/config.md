@@ -1,3 +1,4 @@
+/**
 # The Kubo config file
 
 The Kubo config file is a JSON document located at `$IPFS_PATH/config`. It
@@ -4157,3 +4158,4 @@ an implicit default when missing from the config file:
 ----
 
 [multiaddr]: https://docs.ipfs.tech/concepts/glossary/#multiaddr
+**/
